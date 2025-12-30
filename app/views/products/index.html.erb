@@ -1,0 +1,18 @@
+<<h1>Products</h1>
+<ul>
+  <% @products.each do |product| %>
+    <li>
+      <strong><%= product.name %></strong> - <%= product.price %> - <%= product.description %>
+    </li>
+  <% end %>
+</ul>
+
+
+<h1>Customers</h1>
+<ul>
+  <% @customers.each do |customer| %>
+    <li>
+      <strong><%= customer.name %></strong> - <%= customer.email %> - <%= customer.address %>
+    </li>
+  <% end %>
+</ul>
